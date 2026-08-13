@@ -1,0 +1,60 @@
+/* ============================================
+   habilidades.css
+   Estilos exclusivos de resources/views/habilidades.blade.php
+   Requiere que base.css esté cargado antes.
+   ============================================ */
+
+.skill-item {
+    margin-bottom: 22px;
+}
+
+.skill-item:last-child {
+    margin-bottom: 0;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--color-text);
+}
+
+.skill-bar {
+    width: 100%;
+    height: 10px;
+    background-color: var(--color-border);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    border-radius: 999px;
+}
+
+.skill-fill-learning {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.tag-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.tag {
+    background-color: #eef2ff;
+    color: var(--color-primary-dark);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.tag-learning {
+    background-color: #fef3c7;
+    color: #92400e;
+}
