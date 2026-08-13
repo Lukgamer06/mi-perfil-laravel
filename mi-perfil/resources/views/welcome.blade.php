@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Mi Perfil - Lucas Ardila</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/base.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/perfil.css') }}">
 </head>
 <body>
 

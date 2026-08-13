@@ -1,0 +1,14 @@
+/* ============================================
+   intereses.css
+   Estilos exclusivos de resources/views/intereses.blade.php
+   Requiere que base.css esté cargado antes.
+   ============================================ */
+
+.interest-card {
+    text-align: center;
+}
+
+.interest-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
