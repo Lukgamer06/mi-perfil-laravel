@@ -1,0 +1,38 @@
+/* ============================================
+   metas.css
+   Estilos exclusivos de resources/views/metas.blade.php
+   Requiere que base.css esté cargado antes.
+   ============================================ */
+
+.goal-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.goal-icon {
+    font-size: 2.4rem;
+}
+
+.timeline-card {
+    position: relative;
+    padding-top: 36px;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 16px;
+    left: 32px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    box-shadow: 0 0 0 4px #cffafe;
+}
+
+@media (max-width: 640px) {
+    .goal-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
